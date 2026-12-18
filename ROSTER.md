@@ -17,5 +17,5 @@
 ---
 
 ## Cross-Reference
-- **Portfolio ROSTER**: `../Gillsystems_games/ROSTER.md`
+- **Portfolio ROSTER**: `../Gillsystems_Deadwood/ROSTER.md`
 - **Master ROSTER**: `../Agents/ROSTER.md`
